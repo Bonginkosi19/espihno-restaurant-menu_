@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://bonginkosi19.github.io/espihno-restaurant-menu_/sitemap.xml
