@@ -1,0 +1,18 @@
+{
+  "short_name": "Espinho",
+  "name": "Espinho Restaurant & Bar",
+  "description": "Menu, reservations and ordering for Espinho Restaurant & Bar, Siteki, Eswatini.",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any",
+      "purpose": "any maskable"
+    }
+  ],
+  "start_url": ".",
+  "scope": ".",
+  "display": "standalone",
+  "theme_color": "#0a0a0a",
+  "background_color": "#0a0a0a"
+}

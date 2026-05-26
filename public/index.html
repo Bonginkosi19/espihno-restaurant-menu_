@@ -1,30 +1,69 @@
-
 <!DOCTYPE html>
 <html lang="en">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#000000" />
-    <meta name="description" content="Espinho Restaurant & Bar - Modern Contemporary Italian Dining in Siteki, Eswatini. Explore our menu featuring premium seafood, Italian pasta, grilled meats, signature cocktails, and fine wines." />
-    <meta name="keywords" content="Espinho, Restaurant, Siteki, Eswatini, Italian food, fine dining, cocktails, seafood, menu" />
-    
-    <!-- Open Graph / Facebook -->
-    <meta property="og:type" content="website" />
-    <meta property="og:title" content="Espinho Menu | Restaurant & Bar" />
-    <meta property="og:description" content="Modern Contemporary Italian Dining in Siteki, Eswatini" />
-    
+    <meta name="theme-color" content="#0a0a0a" />
+    <meta name="description" content="Espinho Restaurant & Bar — Modern Contemporary Italian Dining in Siteki, Eswatini. Browse the menu, reserve a table, or order via WhatsApp: premium seafood, prime cuts, signature cocktails and fine wines." />
+    <meta name="keywords" content="Espinho, Restaurant, Siteki, Eswatini, Italian food, fine dining, cocktails, seafood, menu, reservations, WhatsApp order" />
+
+    <link rel="canonical" href="https://bonginkosi19.github.io/espihno-restaurant-menu_/" />
+    <link rel="icon" href="icon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="icon.svg" />
+    <link rel="manifest" href="manifest.json" />
+
+    <!-- Open Graph / Facebook / WhatsApp -->
+    <meta property="og:type" content="restaurant" />
+    <meta property="og:title" content="Espinho Restaurant & Bar — Siteki, Eswatini" />
+    <meta property="og:description" content="Modern Contemporary Italian Dining. Menu, reservations & WhatsApp ordering." />
+    <meta property="og:url" content="https://bonginkosi19.github.io/espihno-restaurant-menu_/" />
+    <!-- TODO: add a 1200x630 raster og-image.jpg in public/ for rich social cards; SVG is a fallback. -->
+    <meta property="og:image" content="https://bonginkosi19.github.io/espihno-restaurant-menu_/icon.svg" />
+
     <!-- Twitter -->
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Espinho Menu | Restaurant & Bar" />
-    
-    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🍝</text></svg>" />
-    <title>Espinho Menu | Restaurant & Bar - Siteki, Eswatini</title>
-    
-    <!-- Tailwind CSS CDN -->
-    <script src="https://cdn.tailwindcss.com"></script>
+    <meta name="twitter:title" content="Espinho Restaurant & Bar" />
+    <meta name="twitter:description" content="Modern Contemporary Italian Dining in Siteki, Eswatini." />
+
+    <title>Espinho Restaurant & Bar | Menu, Reservations & Ordering — Siteki, Eswatini</title>
+
+    <!-- Structured data: keep in sync with src/config/restaurant.js -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Restaurant",
+      "name": "Espinho Restaurant & Bar",
+      "description": "Modern Contemporary Italian Dining in Siteki, Eswatini.",
+      "servesCuisine": ["Italian", "Seafood", "Steakhouse"],
+      "priceRange": "$$",
+      "url": "https://bonginkosi19.github.io/espihno-restaurant-menu_/",
+      "image": "https://bonginkosi19.github.io/espihno-restaurant-menu_/icon.svg",
+      "telephone": "+26878760543",
+      "sameAs": ["https://www.instagram.com/espinho_restaurant_bar/"],
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Plot 136/180, Flame Tree Park",
+        "addressLocality": "Siteki",
+        "addressCountry": "SZ"
+      },
+      "geo": { "@type": "GeoCoordinates", "latitude": -26.4561, "longitude": 31.9486 },
+      "openingHoursSpecification": [
+        { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Friday"], "opens": "08:00", "closes": "22:00" },
+        { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Thursday", "Saturday"], "opens": "09:00", "closes": "22:00" }
+      ]
+    }
+    </script>
   </head>
   <body>
-    <noscript>You need to enable JavaScript to run this app.</noscript>
-    <div id="root"></div>
+    <noscript>
+      <h1>Espinho Restaurant &amp; Bar</h1>
+      <p>Modern Contemporary Italian Dining — Plot 136/180, Flame Tree Park, Siteki, Eswatini.</p>
+      <p>Phone / WhatsApp: +268 7876 0543. Open Mon–Sat. Please enable JavaScript to view the full menu, reserve a table, or order online.</p>
+    </noscript>
+    <div id="root">
+      <div style="min-height:100vh;display:flex;align-items:center;justify-content:center;background:#0a0a0a;color:#fbbf24;font-family:Georgia,serif;font-size:2rem;">
+        Espinho
+      </div>
+    </div>
   </body>
 </html>
